@@ -27,7 +27,7 @@ export function FloatingAI() {
         {
           id: "welcome",
           sender: "bot",
-          text: "Seja muito bem-vindo à **DIAS Advocacia**. Sou o **DIAS AI**, seu assistente jurídico virtual. Para darmos início ao atendimento, com quem tenho a honra de falar?",
+          text: "Seja muito bem-vindo ao **Freitas e Souza Advogados**. Sou o **F&S AI**, seu assistente jurídico virtual. Para darmos início ao atendimento, com quem tenho a honra de falar?",
           timestamp: new Date()
         }
       ]);
@@ -38,7 +38,7 @@ export function FloatingAI() {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, isTyping]);
 
-  const centralNumber = "5583998442989";
+  const centralNumber = "5583981708135";
 
   // Mapeamento de Especialidades para Advogados do Escritório
   const specialtyTriage = (specialtyKey: string, customName?: string) => {
@@ -51,48 +51,38 @@ export function FloatingAI() {
       let waLabel = "";
 
       switch (specialtyKey) {
+        case "imobiliario":
+          botResponse = `Compreendo perfeitamente, prezado(a) **${activeName}**. Demandas de **Direito Imobiliário** de alto padrão, incorporações e transações seguras são coordenadas pela nossa especialista, **Dra. Tereza Freitas (OAB/PB: 25.320)**. Sob profundo rigor técnico, ela desenhará a melhor estratégia para proteger seu patrimônio. Deseja iniciar uma conversa direta com ela no WhatsApp?`;
+          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dra. Tereza Freitas. Gostaria de agendar uma consulta estratégica sobre Direito Imobiliário com suporte da F&S AI.`)}`;
+          waLabel = "Falar com Dra. Tereza Freitas";
+          break;
+        case "regularizacao":
+          botResponse = `Entendo a sua necessidade, prezado(a) **${activeName}**. A **Regularização de Imóveis** urbanos ou rurais, escrituras e usucapião requer ampla experiência cartorária. A **Dra. Tereza Freitas (OAB/PB: 25.320)** lidera nossa divisão de regularizações, garantindo a conformidade total da sua posse. Vamos conversar diretamente no WhatsApp para analisar seu caso?`;
+          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dra. Tereza Freitas. Preciso de suporte especializado em Regularização de Imóveis.`)}`;
+          waLabel = "Falar com Dra. Tereza Freitas";
+          break;
+        case "sucessorio":
+          botResponse = `Compreendo a sensibilidade do tema, prezado(a) **${activeName}**. O **Planejamento Sucessório** inteligente e a blindagem patrimonial familiar são geridos conjuntamente pelas nossas sócias, **Dra. Tereza Freitas (OAB/PB: 25.320)** e **Dra. Gisely Sousa (OAB/PB: 28.450)**. Queremos garantir a harmonia e a preservação do seu patrimônio. Deseja agendar um atendimento WhatsApp?`;
+          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá. Gostaria de agendar uma consulta sobre Planejamento Sucessório / Proteção Patrimonial.`)}`;
+          waLabel = "Falar com Freitas & Souza";
+          break;
         case "empresarial":
-          botResponse = `Compreendo a importância estratégica, prezado(a) **${activeName}**. Suas demandas de **Direito Empresarial e Imobiliário** serão conduzidas pela nossa fundadora, **Dra. Wellem Dias (OAB/PB: 30.120)**. Sob rigor metodológico absoluto, ela desenhará a melhor estratégia jurídica. Deseja iniciar um contato direto com ela via WhatsApp?`;
-          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dra. Wellem Dias. Gostaria de agendar uma consulta jurídica estratégica sobre Direito Empresarial com suporte da DIAS AI.`)}`;
-          waLabel = "Falar com Dra. Wellem Dias";
+          botResponse = `Entendido, prezado(a) **${activeName}**. Suas demandas de **Direito Empresarial**, estruturação societária e constituição de holdings serão conduzidas pela nossa sócia, **Dra. Gisely Sousa (OAB/PB: 28.450)**. Ela desenhará soluções preventivas corporativas focadas em resultados consistentes. Deseja iniciar um contato direto no WhatsApp?`;
+          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dra. Gisely Sousa. Gostaria de suporte sobre demandas societárias / Direito Empresarial.`)}`;
+          waLabel = "Falar com Dra. Gisely Sousa";
           break;
-        case "tributario":
-          botResponse = `Entendo a sua necessidade, prezado(a) **${activeName}**. Suas demandas de **Direito Empresarial e Planejamento Patrimonial** são geridas pela nossa fundadora, **Dra. Wellem Dias (OAB/PB: 30.120)**, com sólida atuação combativa. Deseja iniciar uma conversa de agendamento no WhatsApp?`;
-          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dra. Wellem Dias. Preciso de suporte especializado em Direito Empresarial / Planejamento Patrimonial.`)}`;
-          waLabel = "Falar com Dra. Wellem Dias";
+        case "contratos":
+          botResponse = `Compreendido, prezado(a) **${activeName}**. A análise minuciosa, elaboração ou revisão judicial de **Contratos de Alto Padrão** e comerciais complexos é coordenada pela nossa sócia, **Dra. Gisely Sousa (OAB/PB: 28.450)**, com foco em neutralizar riscos e blindar seu negócio. Deseja contatá-la via WhatsApp agora?`;
+          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dra. Gisely Sousa. Gostaria de uma análise estratégica em Contratos comerciais / imobiliários.`)}`;
+          waLabel = "Falar com Dra. Gisely Sousa";
           break;
-        case "bancario":
-          botResponse = `Perfeitamente, prezado(a) **${activeName}**. Cobranças indevidas e **Revisão de Juros** exigem ação célere. O especialista sênior que lidera nossa divisão de **Direito Bancário e Propriedade Intelectual** é o **Dr. João Victor (OAB/PB: 36.890)**. Ele atuará firmemente para reequilibrar seus contratos. Deseja contatá-lo via WhatsApp?`;
-          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dr. João Victor. Gostaria de uma análise estratégica do meu contrato bancário / revisão de juros.`)}`;
-          waLabel = "Falar com Dr. João Victor";
-          break;
-        case "civil":
-          botResponse = `Compreendido, prezado(a) **${activeName}**. A análise técnica de **Contratos e Propriedade Intelectual** requer cuidados boutique. O **Dr. João Victor (OAB/PB: 36.890)** coordena essas frentes em nossa banca, assegurando a defesa de seus direitos. Vamos iniciar um contato com ele via WhatsApp agora?`;
-          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dr. João Victor. Gostaria de tirar dúvidas sobre Propriedade Intelectual / Revisão Contratual.`)}`;
-          waLabel = "Falar com Dr. João Victor";
-          break;
-        case "trabalhista":
-          botResponse = `Compreendido, prezado(a) **${activeName}**. Para consultoria preventiva ou mitigação de passivos trabalhistas, o **Dr. João Victor (OAB/PB: 36.890)** é nosso especialista dedicado em **Direito Trabalhista**. Gostaria de ser direcionado(a) ao canal dele no WhatsApp para agendamento?`;
-          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dr. João Victor. Gostaria de suporte estratégico sobre demandas trabalhistas.`)}`;
-          waLabel = "Falar com Dr. João Victor";
-          break;
-        case "familia":
-          botResponse = `Compreendo a sensibilidade do caso, prezado(a) **${activeName}**. Divórcios, partilhas e inventários exigem atendimento humanizado e **absoluto sigilo**. A especialista sênior coordenadora desta área é a **Dra. Ana Beatriz (OAB/PB: 35.412)**. Deseja abrir um canal seguro de agendamento com ela no WhatsApp?`;
-          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dra. Ana Beatriz. Gostaria de agendar um atendimento sigiloso sobre Direito de Família / Sucessões.`)}`;
-          waLabel = "Falar com Dra. Ana Beatriz";
-          break;
-        case "previdenciario":
-          botResponse = `Entendo a relevância, prezado(a) **${activeName}**. Concessões de **Aposentadorias e Benefícios (INSS)** requerem planejamento criterioso. Nossa especialista dedicada é a **Dra. Ana Beatriz (OAB/PB: 35.412)**, que cuidará de toda a tramitação ágil. Gostaria de contatá-la via WhatsApp?`;
-          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dra. Ana Beatriz. Gostaria de agendar uma consulta estratégica sobre Aposentadoria / Benefício Previdenciário.`)}`;
-          waLabel = "Falar com Dra. Ana Beatriz";
-          break;
-        case "criminal":
-          botResponse = `Urgência compreendida, prezado(a) **${activeName}**. Nossa banca poderá orientá-lo(a) no encaminhamento adequado da demanda. Gostaria de ser transferido(a) agora para o canal central da **DIAS Advocacia** no WhatsApp?`;
-          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, DIAS Advocacia. Preciso de suporte jurídico urgente.`)}`;
-          waLabel = "Falar com a Banca DIAS";
+        case "inventario":
+          botResponse = `Compreendo a urgência e o momento, prezado(a) **${activeName}**. A condução de **Inventários céleres** (judiciais ou em cartório) e partilhas é feita sob máximo sigilo pela **Dra. Tereza Freitas (OAB/PB: 25.320)**, buscando sempre transparência, assertividade e economia fiscal. Deseja iniciar um contato direto no WhatsApp para agendamento?`;
+          waLink = `https://wa.me/${centralNumber}?text=${encodeURIComponent(`Olá, Dra. Tereza Freitas. Gostaria de agendar um atendimento sigiloso sobre Inventários e Partilha de bens.`)}`;
+          waLabel = "Falar com Dra. Tereza Freitas";
           break;
         default:
-          botResponse = `Compreendo, prezado(a) **${activeName}**. Como advocacia boutique, atuamos com absoluto rigor nas principais áreas cíveis e corporativas. Qual das especialidades melhor atende à sua necessidade jurídica atual?`;
+          botResponse = `Compreendo, prezado(a) **${activeName}**. Atuamos de forma boutique focando com excelência em Direito Imobiliário, Sucessório e Empresarial. Qual das áreas melhor atende à sua necessidade jurídica atual?`;
           break;
       }
 
@@ -116,23 +106,19 @@ export function FloatingAI() {
     const query = text.toLowerCase();
     const activeName = userName || "prezado(a)";
 
-    if (query.includes("banco") || query.includes("bancario") || query.includes("bancário") || query.includes("divida") || query.includes("dívida") || query.includes("juros") || query.includes("abusivo") || query.includes("abusivos") || query.includes("emprestimo") || query.includes("financiamento") || query.includes("carro") || query.includes("veiculo") || query.includes("leilao") || query.includes("leilão") || query.includes("apreensao") || query.includes("apreensão")) {
-      specialtyTriage("bancario", activeName);
-    } else if (query.includes("empresa") || query.includes("empresarial") || query.includes("societario") || query.includes("societário") || query.includes("compliance") || query.includes("governança") || query.includes("fusao") || query.includes("regularização") || query.includes("regularizacao") || query.includes("imovel") || query.includes("imóvel") || query.includes("imobiliário") || query.includes("imobiliaria") || query.includes("terreno") || query.includes("escritura") || query.includes("usucapiao")) {
+    if (query.includes("imobiliario") || query.includes("imobiliário") || query.includes("imovel") || query.includes("imóvel") || query.includes("compra") || query.includes("venda") || query.includes("terreno") || query.includes("construtora") || query.includes("aluguel") || query.includes("locação") || query.includes("locacao")) {
+      specialtyTriage("imobiliario", activeName);
+    } else if (query.includes("regularizar") || query.includes("regularizacao") || query.includes("regularização") || query.includes("usucapiao") || query.includes("usucapião") || query.includes("escritura") || query.includes("registro") || query.includes("posse") || query.includes("adjudicação") || query.includes("adjudicacao")) {
+      specialtyTriage("regularizacao", activeName);
+    } else if (query.includes("sucessorio") || query.includes("sucessório") || query.includes("planejamento") || query.includes("holding") || query.includes("patrimonio") || query.includes("patrimônio") || query.includes("herança") || query.includes("heranca") || query.includes("sucessão") || query.includes("sucessao") || query.includes("testamento")) {
+      specialtyTriage("sucessorio", activeName);
+    } else if (query.includes("empresa") || query.includes("empresarial") || query.includes("societario") || query.includes("societário") || query.includes("sociedade") || query.includes("fusao") || query.includes("fusão") || query.includes("crescimento") || query.includes("blindagem")) {
       specialtyTriage("empresarial", activeName);
-    } else if (query.includes("contrato") || query.includes("consumidor") || query.includes("revisão") || query.includes("revisao") || query.includes("civil") || query.includes("cdc") || query.includes("danos") || query.includes("indenizacao") || query.includes("processar")) {
-      specialtyTriage("civil", activeName);
-    } else if (query.includes("trabalho") || query.includes("trabalhista") || query.includes("emprego") || query.includes("demissao") || query.includes("clt") || query.includes("fgts") || query.includes("carteira")) {
-      specialtyTriage("trabalhista", activeName);
-    } else if (query.includes("familia") || query.includes("família") || query.includes("divorcio") || query.includes("divórcio") || query.includes("partilha") || query.includes("inventario") || query.includes("inventário") || query.includes("herança") || query.includes("pensao") || query.includes("guarda") || query.includes("casamento")) {
-      specialtyTriage("familia", activeName);
-    } else if (query.includes("aposentadoria") || query.includes("previdenciario") || query.includes("previdenciário") || query.includes("beneficio") || query.includes("benefício") || query.includes("loas") || query.includes("bpc") || query.includes("inss") || query.includes("auxilio")) {
-      specialtyTriage("previdenciario", activeName);
-    } else if (query.includes("criminal") || query.includes("vítima") || query.includes("vitima") || query.includes("policia") || query.includes("delegacia") || query.includes("crime") || query.includes("processo penal") || query.includes("defesa criminal") || query.includes("prisao") || query.includes("prisão")) {
-      specialtyTriage("criminal", activeName);
-    } else if (query.includes("admin") || query.includes("servidor") || query.includes("publico") || query.includes("público") || query.includes("concurso") || query.includes("prefeitura") || query.includes("estado") || query.includes("tributario") || query.includes("tributário")) {
-      specialtyTriage("tributario", activeName);
-    } else if (query.includes("endereco") || query.includes("endereço") || query.includes("onde") || query.includes("localizacao") || query.includes("localização") || query.includes("fica") || query.includes("campina")) {
+    } else if (query.includes("contrato") || query.includes("contratos") || query.includes("distrato") || query.includes("revisão") || query.includes("revisao") || query.includes("cláusula") || query.includes("analise") || query.includes("análise")) {
+      specialtyTriage("contratos", activeName);
+    } else if (query.includes("inventario") || query.includes("inventário") || query.includes("partilha") || query.includes("bens") || query.includes("falecimento") || query.includes("obito") || query.includes("óbito") || query.includes("morte")) {
+      specialtyTriage("inventario", activeName);
+    } else if (query.includes("endereco") || query.includes("endereço") || query.includes("onde") || query.includes("localizacao") || query.includes("localização") || query.includes("fica") || query.includes("joao pessoa") || query.includes("joão pessoa") || query.includes("pb")) {
       setIsTyping(true);
       setTimeout(() => {
         setIsTyping(false);
@@ -141,9 +127,9 @@ export function FloatingAI() {
           {
             id: Math.random().toString(),
             sender: "bot",
-            text: `Nossa sede está localizada no Centro de Campina Grande/PB, na **Rua Afonso Campos, 304 - Salas 13 e 14**. Teremos a honra de recebê-lo(a) para uma consulta. Deseja abrir a rota no Google Maps?`,
+            text: `Nossa sede está localizada na **Avenida Pombal, nº 1504, Manaíra, João Pessoa/PB**. Teremos a honra de recebê-lo(a) para uma consulta. Deseja abrir a rota no Google Maps?`,
             timestamp: new Date(),
-            whatsappLink: "https://share.google/OqIFiSvPTdZo2Divq",
+            whatsappLink: "https://maps.google.com/?q=Avenida+Pombal+1504+Manaira+Joao+Pessoa",
             whatsappLabel: "Abrir Google Maps"
           }
         ]);
@@ -226,7 +212,7 @@ export function FloatingAI() {
           {
             id: Math.random().toString(),
             sender: "bot",
-            text: `É uma honra, prezado(a) **${displayName}**. A DIAS Advocacia atua sob rigor absoluto. Para direcioná-lo(a) ao especialista correto de nossa banca, qual demanda jurídica necessita de nossa intervenção hoje? (Ou selecione uma das opções abaixo)`,
+            text: `É uma honra, prezado(a) **${displayName}**. O Freitas e Souza Advogados atua sob rigor absoluto. Para direcioná-lo(a) ao especialista correto de nossa banca, qual demanda jurídica necessita de nossa intervenção hoje? (Ou selecione uma das opções abaixo)`,
             timestamp: new Date()
           }
         ]);
@@ -274,7 +260,7 @@ export function FloatingAI() {
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
         className="w-14 h-14 bg-gold-500 hover:bg-gold-400 text-brand-900 rounded-full flex items-center justify-center shadow-2xl relative transition-colors duration-300"
-        aria-label="Conversar com o DIAS AI"
+        aria-label="Conversar com o F&S AI"
       >
         <AnimatePresence mode="wait">
           {isOpen ? (
@@ -322,11 +308,11 @@ export function FloatingAI() {
             <div className="p-4 border-b border-white/5 bg-brand-800 flex items-center justify-between">
               <div className="flex items-center gap-3">
                 <div className="w-9 h-9 rounded-full overflow-hidden border border-gold-500/30 relative shrink-0">
-                  <img src="/wellem_dias.jpg" alt="Dra. Wellem Dias" className="w-full h-full object-cover object-top" />
+                  <img src="/foto_advogadas_1.avif" alt="Dras. Gisely e Tereza" className="w-full h-full object-cover object-top" />
                   <span className="absolute bottom-0 right-0 w-2 h-2 bg-green-500 rounded-full border border-brand-800 z-10" />
                 </div>
                 <div className="flex flex-col">
-                  <span className="font-display font-medium text-white text-sm">DIAS AI</span>
+                  <span className="font-display font-medium text-white text-sm">F&S AI</span>
                   <span className="text-[9px] uppercase tracking-widest text-gold-500 font-semibold font-sans">Triagem Jurídica Conversacional</span>
                 </div>
               </div>
@@ -385,40 +371,40 @@ export function FloatingAI() {
             {/* Sugestões Rápidas (Chips Clicáveis) */}
             <div className="px-4 py-2 border-t border-white/5 bg-brand-900/50 flex flex-wrap gap-2 overflow-x-auto max-h-[110px]">
               <button
-                onClick={() => handleChipClick("🏢 Empresarial & Imóveis", "empresarial")}
+                onClick={() => handleChipClick("🏢 Direito Imobiliário", "imobiliario")}
                 className="text-[9px] uppercase tracking-wider font-semibold text-gold-500 bg-gold-500/5 border border-gold-500/20 hover:bg-gold-500 hover:text-brand-900 px-3 py-1.5 rounded-full transition-all duration-300 shrink-0"
               >
-                🏢 Empresarial & Imóveis
+                🏢 Direito Imobiliário
               </button>
               <button
-                onClick={() => handleChipClick("💰 Bancário & Juros", "bancario")}
+                onClick={() => handleChipClick("🔍 Regularização Imobiliária", "regularizacao")}
                 className="text-[9px] uppercase tracking-wider font-semibold text-gold-500 bg-gold-500/5 border border-gold-500/20 hover:bg-gold-500 hover:text-brand-900 px-3 py-1.5 rounded-full transition-all duration-300 shrink-0"
               >
-                💰 Bancário & Juros
+                🔍 Regularização Imobiliária
               </button>
               <button
-                onClick={() => handleChipClick("📝 Contratos & Consumidor", "civil")}
+                onClick={() => handleChipClick("👨‍👩‍👧‍👦 Planejamento Sucessório", "sucessorio")}
                 className="text-[9px] uppercase tracking-wider font-semibold text-gold-500 bg-gold-500/5 border border-gold-500/20 hover:bg-gold-500 hover:text-brand-900 px-3 py-1.5 rounded-full transition-all duration-300 shrink-0"
               >
-                📝 Contratos & Consumidor
+                👨‍👩‍👧‍👦 Planejamento Sucessório
               </button>
               <button
-                onClick={() => handleChipClick("🏠 Família & Divórcios", "familia")}
+                onClick={() => handleChipClick("📈 Direito Empresarial", "empresarial")}
                 className="text-[9px] uppercase tracking-wider font-semibold text-gold-500 bg-gold-500/5 border border-gold-500/20 hover:bg-gold-500 hover:text-brand-900 px-3 py-1.5 rounded-full transition-all duration-300 shrink-0"
               >
-                🏠 Família & Divórcios
+                📈 Direito Empresarial
               </button>
               <button
-                onClick={() => handleChipClick("👴 Previdenciário & INSS", "previdenciario")}
+                onClick={() => handleChipClick("📝 Análise de Contratos", "contratos")}
                 className="text-[9px] uppercase tracking-wider font-semibold text-gold-500 bg-gold-500/5 border border-gold-500/20 hover:bg-gold-500 hover:text-brand-900 px-3 py-1.5 rounded-full transition-all duration-300 shrink-0"
               >
-                👴 Previdenciário & INSS
+                📝 Análise de Contratos
               </button>
               <button
-                onClick={() => handleChipClick("⚖️ Defesa Criminal & Vítimas", "criminal")}
+                onClick={() => handleChipClick("⚖️ Inventários & Partilhas", "inventario")}
                 className="text-[9px] uppercase tracking-wider font-semibold text-gold-500 bg-gold-500/5 border border-gold-500/20 hover:bg-gold-500 hover:text-brand-900 px-3 py-1.5 rounded-full transition-all duration-300 shrink-0"
               >
-                ⚖️ Defesa Criminal & Vítimas
+                ⚖️ Inventários & Partilhas
               </button>
             </div>
 
