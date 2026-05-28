@@ -9,7 +9,7 @@ export function Advogados() {
       role: "Sócia-Fundadora • Contratos & Riscos",
       oab: "OAB/PB: 28.450",
       spec: "Estruturação de contratos, gestão de riscos corporativos e negociações estratégicas de alta complexidade.",
-      image: "/foto_advogadas_1.avif",
+      image: "/foto_advogadas_2.avif",
       bio: "Sócia-fundadora do Freitas e Souza Advogados. Especialista em estruturação de contratos de alto padrão, gestão preventiva de riscos e negociação corporativa, assegurando que cada cliente tome decisões conscientes, bem fundamentadas e juridicamente blindadas.",
       whatsapp: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Dra.%20Gisely%20Sousa.%20Gostaria%20de%20agendar%20um%20atendimento%20jur%C3%ADdico%20especializado."
     },
@@ -19,7 +19,7 @@ export function Advogados() {
       role: "Sócia-Fundadora • Direito Imobiliário & Sucessório",
       oab: "OAB/PB: 25.320",
       spec: "Transações imobiliárias de alto padrão, incorporações, revisões contratuais e planejamento sucessório patrimonial.",
-      image: "/foto_advogadas_2.avif",
+      image: "/foto_advogadas_1.avif",
       bio: "Sócia-fundadora do Freitas e Souza Advogados. Possui vasta experiência em negócios imobiliários, incorporações de alto padrão, auditorias e revisões contratuais, bem como no planejamento sucessório familiar e corporativo, focando sempre em minimizar impactos financeiros e litígios com máxima transparência.",
       whatsapp: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Dra.%20Tereza%20Freitas.%20Gostaria%20de%20agendar%20um%20atendimento%20jur%C3%ADdico%20especializado."
     }

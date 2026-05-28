@@ -139,7 +139,7 @@ export function Home() {
       role: "Sócia-Fundadora • Contratos & Riscos",
       oab: "OAB/PB: 28.450",
       spec: "Estruturação de contratos, gestão de riscos jurídicos e negociações corporativas de alta performance.",
-      image: "/foto_advogadas_1.avif",
+      image: "/foto_advogadas_2.avif",
       bio: "Especialista em estruturação de contratos complexos, gestão de riscos e negociação, assegurando decisões conscientes e seguras para a proteção patrimonial."
     },
     {
@@ -148,7 +148,7 @@ export function Home() {
       role: "Sócia-Fundadora • Direito Imobiliário",
       oab: "OAB/PB: 25.320",
       spec: "Transações imobiliárias de alto padrão, incorporações, regularizações e planejamento sucessório patrimonial.",
-      image: "/foto_advogadas_2.avif",
+      image: "/foto_advogadas_1.avif",
       bio: "Vasta experiência em negócios imobiliários, incorporações, revisões contratuais, inventários céleres e planejamento sucessório para proteção patrimonial."
     }
   ];
@@ -622,7 +622,7 @@ export function Home() {
                 className="absolute -top-4 right-0 w-1/3 aspect-square border-[4px] border-brand-900 shadow-xl overflow-hidden z-20"
               >
                 <img 
-                  src="/foto_advogadas_2.avif" 
+                  src="/foto_advogadas_1.avif" 
                   alt="Dra. Tereza Freitas" 
                   className="w-full h-full object-cover grayscale opacity-90 hover:opacity-100 transition-opacity duration-750 object-top"
                 />
