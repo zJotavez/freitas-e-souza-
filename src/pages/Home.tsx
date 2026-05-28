@@ -99,8 +99,8 @@ export function Home() {
       }
       
       const normalizedScroll = container.scrollLeft % setWidth;
-      const cardWidth = setWidth / 3;
-      const index = Math.round(normalizedScroll / cardWidth) % 3;
+      const cardWidth = setWidth / 2;
+      const index = Math.round(normalizedScroll / cardWidth) % 2;
       setActiveDot(index);
     }
   };
@@ -112,7 +112,7 @@ export function Home() {
     handleInteractionStart();
 
     const setWidth = container.scrollWidth / 3;
-    const cardWidth = setWidth / 3;
+    const cardWidth = setWidth / 2;
     const scrollAmount = direction === "left" ? -cardWidth : cardWidth;
 
     container.scrollTo({
@@ -134,108 +134,99 @@ export function Home() {
 
   const team = [
     {
-      id: "wellem",
-      name: "Dra. Wellem Dias",
-      role: "Fundadora • Diretora Executiva",
-      oab: "OAB/PB: 30.120",
-      spec: "Direito Empresarial, Família e Planejamento Patrimonial",
-      image: "/wellem_dias.jpg",
-      bio: "Especialista em Direito Empresarial, Governança Corporativa e Sucessões. Atuação estratégica com foco em resultados rápidos, seguros e eficientes."
+      id: "gisely",
+      name: "Dra. Gisely Sousa",
+      role: "Sócia-Fundadora • Contratos & Riscos",
+      oab: "OAB/PB: 28.450",
+      spec: "Estruturação de contratos, gestão de riscos jurídicos e negociações corporativas de alta performance.",
+      image: "/foto_advogadas_1.avif",
+      bio: "Especialista em estruturação de contratos complexos, gestão de riscos e negociação, assegurando decisões conscientes e seguras para a proteção patrimonial."
     },
     {
-      id: "ana",
-      name: "Dra. Ana Beatriz",
-      role: "Advogada Associada Sênior",
-      oab: "OAB/PB: 35.412",
-      spec: "Direito de Família, Previdenciário (Aposentadorias e Benefícios)",
-      image: "/ana_beatriz.jpg",
-      bio: "Atendimento humanizado na concessão de aposentadorias, benefícios previdenciários, divórcios e planejamentos de partilha de bens."
-    },
-    {
-      id: "joao",
-      name: "Dr. João Victor",
-      role: "Advogado Associado Sênior",
-      oab: "OAB/PB: 36.890",
-      spec: "Direito Trabalhista, Propriedade Intelectual e Direito Bancário",
-      image: "/joao_victor.jpg",
-      bio: "Foco na mitigação de riscos contratuais, reequilíbrio de contratos financeiros abusivos e na proteção estratégica de marcas e patentes."
+      id: "tereza",
+      name: "Dra. Tereza Freitas",
+      role: "Sócia-Fundadora • Direito Imobiliário",
+      oab: "OAB/PB: 25.320",
+      spec: "Transações imobiliárias de alto padrão, incorporações, regularizações e planejamento sucessório patrimonial.",
+      image: "/foto_advogadas_2.avif",
+      bio: "Vasta experiência em negócios imobiliários, incorporações, revisões contratuais, inventários céleres e planejamento sucessório para proteção patrimonial."
     }
   ];
 
   const especialidades = [
     { 
       id: 1, 
-      title: "Direito Empresarial", 
-      desc: "Consultoria corporativa preventiva, estruturação societária, compliance, governança e contratos estratégicos.",
-      bg: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600"
-    },
-    { 
-      id: 2, 
-      title: "Regularização Imobiliária", 
-      desc: "Regularizações de imóveis urbanos e rurais, auditoria de riscos documentais e segurança nas transações imobiliárias.",
+      title: "Direito Imobiliário", 
+      desc: "Assessoria em transações de compra e venda de imóveis, incorporações, leilões e segurança em negócios imobiliários.",
       bg: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=600"
     },
     { 
-      id: 3, 
-      title: "Direito Bancário & Juros Abusivos", 
-      desc: "Revisão judicial de contratos bancários abusivos, suspensão de leilões e repactuação de dívidas de alta complexidade.",
-      bg: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=600"
+      id: 2, 
+      title: "Regularização de Imóveis", 
+      desc: "Regularizações urbanas e rurais, usucapião, regularização de escrituras, averbações e desmembramentos.",
+      bg: "/imovel_luxo_home.png"
     },
     { 
-      id: 4, 
-      title: "Direito de Família", 
-      desc: "Sucessões, partilha patrimonial, inventários rápidos, divórcios consensuais e litígios com máximo sigilo e respeito.",
+      id: 3, 
+      title: "Planejamento Sucessório", 
+      desc: "Estruturação de holdings familiares, proteção de ativos, doações e partilha sucessória inteligente com sigilo.",
       bg: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=600"
     },
     { 
+      id: 4, 
+      title: "Direito Empresarial", 
+      desc: "Consultoria corporativa preventiva, estruturação societária, compliance, governança e contratos comerciais.",
+      bg: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600"
+    },
+    { 
       id: 5, 
-      title: "Previdenciário & Aposentadorias", 
-      desc: "Planejamento previdenciário, concessão de aposentadorias de regimes diversos e benefícios assistenciais no INSS.",
-      bg: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=600"
+      title: "Contratos de Alto Padrão", 
+      desc: "Elaboração, análise e revisão judicial de contratos imobiliários, corporativos e comerciais complexos.",
+      bg: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=600"
     },
     { 
       id: 6, 
-      title: "Defesa Criminal Especializada", 
-      desc: "Atuação criminal contundente nos tribunais estaduais e federais, e assistência especializada completa a vítimas.",
+      title: "Inventários & Partilhas", 
+      desc: "Condução célere de inventários extrajudiciais e judiciais, divórcios consensuais e partilha amigável de patrimônio.",
       bg: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=600"
     }
   ];
 
   const depoimentos = [
     { 
-      name: "Fernanda Albuquerque", 
-      date: "12/05/2025", 
-      text: "Atendimento excepcional! A Dra. Ana Beatriz resolveu minha aposentadoria com rapidez e dedicação que raramente se vê. Recomendo de olhos fechados.", 
-      initial: "F" 
+      name: "Mariana Vasconcelos", 
+      date: "14/05/2026", 
+      text: "Fui extremamente bem atendida! A Dra. Tereza Freitas resolveu a regularização do meu imóvel de forma rápida e com uma competência excepcional. Nota 10!", 
+      initial: "M" 
     },
     { 
-      name: "Carlos Eduardo Melo", 
-      date: "08/05/2025", 
-      text: "Dr. João Victor é impressionante. Resolveu uma questão trabalhista complexa com muita competência e transparência durante todo o processo.", 
+      name: "Carlos Alberto Gouveia", 
+      date: "09/05/2026", 
+      text: "Dra. Gisely Sousa demonstrou domínio absoluto na estruturação do contrato comercial da nossa empresa. Condução ética e muito precisa. Altamente recomendada.", 
       initial: "C" 
     },
     { 
-      name: "Juliana Wanderley", 
-      date: "02/05/2025", 
-      text: "A Dra. Wellem Dias demonstrou domínio absoluto do meu caso. Além de excelente profissional, é uma pessoa de caráter exemplar.", 
+      name: "Juliana Montenegro", 
+      date: "04/05/2026", 
+      text: "O planejamento sucessório da minha família foi conduzido com extrema sensibilidade, sigilo e maestria técnica por ambas as advogadas do escritório. Excelente trabalho.", 
       initial: "J" 
     },
     { 
-      name: "Roberto Figueiredo", 
-      date: "28/04/2025", 
-      text: "Equipe altamente qualificada e comprometida. Senti segurança desde a primeira consulta. Resultado excelente na revisão contratual.", 
+      name: "Roberto Farias", 
+      date: "28/04/2026", 
+      text: "Atuação impecável na blindagem patrimonial da nossa holding. A segurança contratual que temos hoje com a Freitas e Souza é incomparável.", 
       initial: "R" 
     },
     { 
-      name: "Patrícia Sousa", 
-      date: "20/04/2025", 
-      text: "Serviço diferenciado, ético e eficiente. A Dra. Ana Beatriz cuidou do meu inventário com toda atenção e humanidade que o momento exigia.", 
+      name: "Patrícia Sales", 
+      date: "21/04/2026", 
+      text: "Serviço altamente qualificado e humanizado. A Dra. Tereza conduziu nosso inventário extrajudicial com agilidade e total transparência, reduzindo muito os custos.", 
       initial: "P" 
     },
     { 
-      name: "Anderson Cavalcante", 
-      date: "15/04/2025", 
-      text: "Profissionalismo de alto nível. O escritório me surpreendeu positivamente. Cumpriram tudo o que prometeram e no prazo acordado.", 
+      name: "Anderson Cavalcanti", 
+      date: "15/04/2026", 
+      text: "Escritório de ponta. A consultoria imobiliária preventiva deles nos salvou de um grande prejuízo na aquisição de um terreno comercial em João Pessoa.", 
       initial: "A" 
     }
   ];
@@ -252,8 +243,8 @@ export function Home() {
           style={{ scale: heroScale, y: heroY, opacity: heroOpacity }}
         >
           <img 
-            src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=2000" 
-            alt="Dias Advocacia - Escritório de Advocacia" 
+            src="/imovel_luxo_home.png" 
+            alt="Freitas e Souza - Advocacia Imobiliária Premium" 
             className="w-full h-full object-cover grayscale contrast-115 brightness-[0.55] object-center"
           />
         </motion.div>
@@ -272,21 +263,21 @@ export function Home() {
           >
             <motion.div variants={fadeInUp} className="flex items-center gap-4 mb-6">
               <div className="w-8 h-px bg-gold-500" />
-              <span className="text-[10px] uppercase tracking-[0.4em] font-medium text-gold-500">DIAS ADVOCACIA</span>
+              <span className="text-[10px] uppercase tracking-[0.4em] font-medium text-gold-500">FREITAS E SOUZA ADVOGADOS</span>
             </motion.div>
             
             <motion.h1 variants={fadeInUp} className="text-5xl md:text-7xl lg:text-8xl font-display font-extralight tracking-tight leading-[1.05] text-cashmere-300 mb-8">
-              Defendendo direitos com <br/> 
-              <span className="font-serif italic font-light text-gold-500 select-none">estratégia & prestígio.</span>
+              Protegendo seu patrimônio, <br/> 
+              <span className="font-serif italic font-light text-gold-500 select-none">garantindo seus resultados.</span>
             </motion.h1>
             
             <motion.p variants={fadeInUp} className="text-base md:text-lg text-cashmere-500/80 mb-10 max-w-2xl leading-relaxed font-light text-balance">
-              Sob a leadership da Dra. Wellem Dias, atuamos com rigor, ética e método absoluto para construir soluções jurídicas ágeis, eficientes e responsáveis.
+              Especialistas em Direito Imobiliário, Sucessório e Empresarial. Oferecemos soluções jurídicas estratégicas e personalizadas para blindar seu patrimônio e garantir a segurança de suas transações e negócios.
             </motion.p>
             
             <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row gap-5">
               <a 
-                href="https://wa.me/5583998765432?text=Ol%C3%A1%2C%20DIAS%20Advocacia.%20Gostaria%20de%20agendar%20um%20atendimento%20jur%C3%ADdico%20especializado."
+                href="https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Freitas%20e%20Souza%20Advogados.%20Gostaria%20de%20agendar%20um%20atendimento%20jur%C3%ADdico%20especializado."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-8 py-4 bg-gold-500 text-brand-900 font-semibold uppercase text-[10px] tracking-[0.25em] text-center hover:bg-gold-400 hover:scale-[1.02] transition-all duration-500 ease-out flex items-center justify-center gap-2 group shadow-xl shadow-gold-500/10 w-full sm:w-auto"
@@ -313,7 +304,7 @@ export function Home() {
       <section className="py-6 bg-brand-800 border-y border-gold-500/15 overflow-hidden relative z-20 select-none">
         <div className="flex whitespace-nowrap overflow-hidden">
           <div className="animate-marquee flex items-center gap-16 text-gold-500/85 font-display font-light text-sm tracking-[0.25em] uppercase">
-            <span>DIAS ADVOCACIA • ÉTICA E TRANSPARÊNCIA • MÉTODO E RIGOR ESTRATÉGICO • COMPROMISSO COM O CLIENTE • DIAS ADVOCACIA • ÉTICA E TRANSPARÊNCIA • MÉTODO E RIGOR ESTRATÉGICO • COMPROMISSO COM O CLIENTE •</span>
+            <span>FREITAS E SOUZA ADVOGADOS • DIREITO IMOBILIÁRIO • PLANEJAMENTO SUCESSÓRIO • SEGURANÇA PATRIMONIAL • ÉTICA E TRANSPARÊNCIA • FREITAS E SOUZA ADVOGADOS • DIREITO IMOBILIÁRIO • PLANEJAMENTO SUCESSÓRIO • SEGURANÇA PATRIMONIAL • ÉTICA E TRANSPARÊNCIA •</span>
           </div>
         </div>
       </section>
@@ -325,11 +316,11 @@ export function Home() {
           <div className="text-center flex flex-col items-center mb-16">
             <div className="flex items-center gap-4 mb-4">
               <div className="w-8 h-px bg-gold-500" />
-              <span className="text-gold-500 font-medium tracking-[0.25em] uppercase text-xs">Membros da Banca</span>
+              <span className="text-gold-500 font-medium tracking-[0.25em] uppercase text-xs">Nossa Banca</span>
               <div className="w-8 h-px bg-gold-500" />
             </div>
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-display font-light text-white max-w-4xl leading-[1.15] text-balance">
-              Corpo jurídico de elite focado em <span className="font-serif italic text-gold-500 font-light">soluções estratégicas.</span>
+              Condução jurídica estratégica focada em <span className="font-serif italic text-gold-500 font-light">resultados e proteção.</span>
             </h2>
           </div>
 
@@ -342,8 +333,8 @@ export function Home() {
           >
             <div className="absolute inset-0 bg-[#070B19]/25 z-10 pointer-events-none" />
             <img 
-              src="/equipe.jpg" 
-              alt="Dias Advocacia - Banca de Advogados Reunida" 
+              src="/foto_advogadas_1.avif" 
+              alt="Freitas e Souza Advogados - Gisely Sousa e Tereza Freitas" 
               className="w-full aspect-[3/2] md:aspect-[16/9] object-cover grayscale object-[center_15%] select-none"
             />
             <div className="absolute bottom-6 left-6 z-20 bg-brand-900/90 backdrop-blur-sm px-6 py-4 border border-white/5 max-w-lg hidden sm:block">
@@ -353,7 +344,7 @@ export function Home() {
           </motion.div>
 
           {/* Versão Desktop (Cards Estáticos Lado a Lado) */}
-          <div className="hidden md:grid grid-cols-3 gap-8">
+          <div className="hidden md:grid grid-cols-2 gap-8 max-w-4xl mx-auto">
             {team.map((person, index) => (
               <motion.div
                 key={person.id}
@@ -478,7 +469,7 @@ export function Home() {
                     if (!container) return;
                     handleInteractionStart();
                     const setWidth = container.scrollWidth / 3;
-                    const cardWidth = setWidth / 3;
+                    const cardWidth = setWidth / 2;
                     container.scrollTo({
                       left: setWidth + idx * cardWidth,
                       behavior: "smooth"
@@ -498,29 +489,29 @@ export function Home() {
         </div>
       </section>
 
-      {/* 4. Cards Conceituais com Imagem de Fundo que Remetem à Advocacia */}
+      {/* 4. Cards Conceituais com Imagem de Fundo que Remetem ao Direito Imobiliário */}
       <section className="py-24 bg-brand-800 border-t border-b border-white/[0.05] relative z-20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { 
-                title: "Segurança Contratual", 
-                subtitle: "Garantia e Rigidez",
-                desc: "Análise estratégica de contratos para identificar juros abusivos e blindar o patrimônio do cliente.",
+                title: "Contratos e Riscos", 
+                subtitle: "Blindagem e Análise",
+                desc: "Análise estratégica e estruturação de contratos imobiliários e comerciais para mitigar riscos patrimoniais.",
                 bg: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800"
               },
               { 
-                title: "Atuação Proativa", 
-                subtitle: "Eficiência e Precisão",
-                desc: "Foco integral em consultoria empresarial consultiva e soluções imobiliárias de alto nível.",
-                bg: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800"
+                title: "Negócios Imobiliários", 
+                subtitle: "Segurança e Proteção",
+                desc: "Assessoria em transações imobiliárias, incorporações de alto padrão e auditoria minuciosa de riscos documentais.",
+                bg: "/imovel_luxo_home.png"
               },
               { 
-                title: "Condução Combativa", 
-                subtitle: "Defesa e Assistência",
-                desc: "Defesa criminal rigorosa, assistência especializada a vítimas e suporte estratégico continuado.",
-                bg: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=800"
+                title: "Planejamento Sucessório", 
+                subtitle: "Preservação Familiar",
+                desc: "Proteção de ativos familiares, planejamento de partilhas em vida e inventários céleres com máximo sigilo.",
+                bg: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800"
               }
             ].map((card, index) => (
               <motion.div
@@ -566,17 +557,17 @@ export function Home() {
                 <span className="text-gold-500 font-medium tracking-[0.25em] uppercase text-xs">Sobre o Escritório</span>
               </div>
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-display font-light text-white mb-8 leading-[1.15] text-balance">
-                Ética, transparência e <span className="font-serif italic text-gold-500 font-light">condução criteriosa.</span>
+                Ética, assertividade e <span className="font-serif italic text-gold-500 font-light">condução estratégica.</span>
               </h2>
               <div className="space-y-6 text-cashmere-500/85 text-[15px] leading-relaxed font-light font-sans text-balance">
                 <p>
-                  Sob a liderança da advogada <strong className="text-white font-medium">Dra. Wellem Dias</strong>, a Dias Advocacia atua com foco em soluções jurídicas responsáveis, eficientes e perfeitamente adequadas à realidade de seus clientes.
+                  No <strong className="text-white font-medium">Freitas e Souza Advogados</strong>, oferecemos soluções jurídicas estratégicas e personalizadas para proteger o patrimônio e os interesses de nossos clientes. Atuamos com excelência no Direito Imobiliário, Contratual, Sucessório e Empresarial, garantindo segurança jurídica, redução de riscos, otimização financeira e proteção patrimonial e familiar.
                 </p>
                 <p>
-                  Nosso método assenta-se em quatro pilares inegociáveis: primeiro, a <strong className="text-white font-medium">compreensão do problema</strong> real de forma atenta; segundo, a <strong className="text-white font-medium">definição da melhor estratégia</strong> legal; terceiro, a <strong className="text-white font-medium">execução precisa e documentada</strong>; e, por fim, o acompanhamento próximo com <strong className="text-white font-medium">comunicação clara e transparente</strong>.
+                  À frente do escritório estão as advogadas <strong className="text-white font-medium">Gisely Sousa e Tereza Freitas</strong>, profissionais com ampla experiência e um olhar estratégico sobre os desafios jurídicos enfrentados por empresas e indivíduos que buscam investir ou proteger seus ativos.
                 </p>
                 <p>
-                  Operamos com atendimento boutique em Campina Grande/PB e ampla projeção nacional, integrando governança corporativa, planejamento patrimonial e defesa contundente perante os órgãos administrativos e judiciais.
+                  Nosso diferencial vai além do conhecimento técnico: trabalhamos com análises minuciosas, planejamento estratégico e execução precisa, sempre com o objetivo de garantir segurança, economia e resultados concretos para nossos clientes.
                 </p>
               </div>
               
@@ -592,7 +583,7 @@ export function Home() {
             {/* Collage de Múltiplas Imagens Reais do Escritório */}
             <div className="lg:col-span-6 relative h-[500px] w-full max-w-lg mx-auto lg:mx-0 select-none">
               
-              {/* Imagem 1: Escritório - Sala de Reunião (Grande) */}
+              {/* Imagem 1: Imóvel de Luxo João Pessoa (Grande) */}
               <motion.div
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
@@ -601,13 +592,13 @@ export function Home() {
                 className="absolute inset-y-8 right-8 left-16 overflow-hidden border border-white/[0.04] shadow-2xl"
               >
                 <img 
-                  src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=80&w=800" 
-                  alt="Dias Advocacia - Sala de Reuniões" 
+                  src="/imovel_luxo_home.png" 
+                  alt="Freitas e Souza - Empreendimento Imobiliário" 
                   className="w-full h-full object-cover grayscale opacity-90 hover:opacity-100 transition-opacity duration-750"
                 />
               </motion.div>
 
-              {/* Imagem 2: Escritório - Biblioteca Jurídica (Inferior Esquerda) */}
+              {/* Imagem 2: Escritório - Sala de Reunião (Inferior Esquerda) */}
               <motion.div
                 initial={{ opacity: 0, x: -30, y: 30 }}
                 whileInView={{ opacity: 1, x: 0, y: 0 }}
@@ -616,13 +607,13 @@ export function Home() {
                 className="absolute -bottom-4 left-0 w-2/3 aspect-[4/3] border-[6px] border-brand-900 shadow-2xl overflow-hidden z-20"
               >
                 <img 
-                  src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&q=80&w=600" 
-                  alt="Dias Advocacia - Biblioteca de Direito" 
+                  src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=80&w=800" 
+                  alt="Freitas e Souza - Sala de Reuniões" 
                   className="w-full h-full object-cover grayscale opacity-90 hover:opacity-100 transition-opacity duration-750"
                 />
               </motion.div>
 
-              {/* Imagem 3: Escritório - Detalhe de Assinatura e Mesa (Pequena Superior Direita) */}
+              {/* Imagem 3: Advogada Tereza Freitas (Pequena Superior Direita) */}
               <motion.div
                 initial={{ opacity: 0, x: 30, y: -20 }}
                 whileInView={{ opacity: 1, x: 0, y: 0 }}
@@ -631,8 +622,8 @@ export function Home() {
                 className="absolute -top-4 right-0 w-1/3 aspect-square border-[4px] border-brand-900 shadow-xl overflow-hidden z-20"
               >
                 <img 
-                  src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=600" 
-                  alt="Dias Advocacia - Recepção Boutique" 
+                  src="/foto_advogadas_2.avif" 
+                  alt="Dra. Tereza Freitas" 
                   className="w-full h-full object-cover grayscale opacity-90 hover:opacity-100 transition-opacity duration-750 object-top"
                 />
               </motion.div>
@@ -813,7 +804,7 @@ export function Home() {
                 </div>
                 <h2 className="text-4xl md:text-5xl font-display font-light text-white leading-tight">
                   Localização estratégica <br />
-                  <span className="font-serif italic text-gold-500 font-light">em Campina Grande/PB.</span>
+                  <span className="font-serif italic text-gold-500 font-light">em João Pessoa/PB.</span>
                 </h2>
               </div>
 
@@ -824,7 +815,7 @@ export function Home() {
                   </div>
                   <div>
                     <h4 className="text-white font-medium text-sm tracking-wide mb-1 font-sans">Endereço Oficial</h4>
-                    <p className="text-cashmere-500/70 text-xs leading-relaxed font-light font-sans">Av. Floriano Peixoto, 546 - Sala 302<br />Centro, Campina Grande - PB<br />CEP: 58400-110</p>
+                    <p className="text-cashmere-500/70 text-xs leading-relaxed font-light font-sans">Avenida Pombal, n˚ 1504<br />Manaíra, João Pessoa - PB<br />CEP: 58038-242</p>
                   </div>
                 </div>
 
@@ -834,7 +825,7 @@ export function Home() {
                   </div>
                   <div>
                     <h4 className="text-white font-medium text-sm tracking-wide mb-1 font-sans">Canais de Contato</h4>
-                    <p className="text-cashmere-500/70 text-xs leading-relaxed font-light font-sans">+55 (83) 99876-5432 • WhatsApp Central<br />Atendimento das 08h às 18h</p>
+                    <p className="text-cashmere-500/70 text-xs leading-relaxed font-light font-sans">+55 (83) 98170-8135 • WhatsApp Central<br />Seg a Sex - 8h às 17h</p>
                   </div>
                 </div>
 
@@ -844,14 +835,14 @@ export function Home() {
                   </div>
                   <div>
                     <h4 className="text-white font-medium text-sm tracking-wide mb-1 font-sans">E-mail</h4>
-                    <p className="text-cashmere-500/70 text-xs leading-relaxed font-light font-sans">atendimento@diasadvocacia.adv.br</p>
+                    <p className="text-cashmere-500/70 text-xs leading-relaxed font-light font-sans">contato@freitassousa.com</p>
                   </div>
                 </div>
               </div>
 
               {/* Botão de Direcionamento Direto no Maps */}
               <a 
-                href="https://share.google/OqIFiSvPTdZo2Divq"
+                href="https://www.google.com/maps?q=Av.+Pombal,+1504+-+Mana%C3%ADra+Jo%C3%A3o+Pessoa+-+PB+58038-242"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white hover:text-gold-500 transition-colors pt-4 group"
@@ -864,8 +855,8 @@ export function Home() {
             {/* Coluna 2: Google Maps Iframe Estilizado Escuro (Afonso Campos 304, CG) */}
             <div className="lg:col-span-7 h-[450px] md:h-[550px] w-full relative border border-white/[0.05] shadow-2xl">
               <iframe
-                title="Google Maps Hato Advogados"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.406981440786!2d-35.8848772!3d-7.2287239!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7aee0f9191d9b3d%3A0x6e2a2223fa8c9d4b!2sR.%20Afonso%20Campos%2C%20304%20-%20Centro%2C%20Campina%20Grande%20-%20PB%2C%2058400-235!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                title="Google Maps Freitas e Souza"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.20815340624!2d-34.8385721!3d-7.100429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ace817e750e393%3A0xe54e605d8f338d3!2sAv.%20Pombal%2C%201504%20-%20Mana%C3%ADra%2C%20Jo%C3%A3o%20Pessoa%20-%20PB%2C%2058038-242!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
                 className="w-full h-full border-0 dark-map absolute inset-0 z-10"
                 allowFullScreen={false}
                 loading="lazy"
@@ -882,7 +873,7 @@ export function Home() {
       {/* 9. Card Final de CTA Dinâmico (VIP Invitation Style) */}
       <section className="py-24 relative overflow-hidden bg-brand-900 border-t border-white/[0.04]">
         <div className="absolute inset-0 mix-blend-multiply opacity-15 grayscale contrast-120 pointer-events-none">
-            <img src="https://images.unsplash.com/photo-1505664177922-24af2dbbed93?auto=format&fit=crop&q=80&w=2000" className="w-full h-full object-cover" alt="" />
+            <img src="/imovel_luxo_home.png" className="w-full h-full object-cover" alt="" />
         </div>
         
         <div className="max-w-5xl mx-auto px-6 relative z-10">
@@ -899,13 +890,13 @@ export function Home() {
             <div className="absolute -bottom-1.5 -right-1.5 w-3 h-3 border-b border-r border-gold-500" />
             
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-display font-light text-white mb-6 leading-tight max-w-3xl mx-auto">
-              Pronto para defender seus <span className="font-serif italic text-gold-500">interesses legais?</span>
+              Pronto para proteger seu <span className="font-serif italic text-gold-500">patrimônio e direitos?</span>
             </h2>
             <p className="text-cashmere-500/70 text-[15px] font-light mb-10 max-w-2xl mx-auto leading-relaxed text-balance">
-              Agende uma consulta estratégica com nossa banca de advogados seniores e garanta a melhor estruturação e defesa patrimonial para seu negócio.
+              Agende uma consulta estratégica com nossa banca especialista e garanta a melhor assessoria para seus negócios, transações imobiliárias e partilhas familiares.
             </p>
             <a 
-              href="https://wa.me/5583998765432?text=Ol%C3%A1%2C%20DIAS%20Advocacia.%20Gostaria%20de%20agendar%20um%20atendimento%20jur%C3%ADdico%20especializado."
+              href="https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Freitas%20e%20Souza%20Advogados.%20Gostaria%20de%20agendar%20um%20atendimento%20jur%C3%ADdico%20especializado."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 px-8 py-4 bg-gold-500 text-brand-900 font-semibold uppercase text-[10px] tracking-[0.25em] hover:bg-gold-400 transition-all duration-500 ease-out hover:scale-[1.02] shadow-xl shadow-gold-500/10"

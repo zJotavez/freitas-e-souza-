@@ -6,50 +6,50 @@ export function AreasAtuacao() {
     { 
       id: 1, 
       icon: Building2, 
-      title: "Direito Empresarial", 
-      desc: "Consultoria corporativa preventiva, estruturação societária, compliance, governança e contratos estratégicos.",
-      bg: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600",
-      link: "https://wa.me/5583998765432?text=Ol%C3%A1%2C%20Dra.%20Wellem%20Dias.%20Gostaria%20de%20um%20atendimento%20jur%C3%ADdico%20especializado%20em%20Direito%20Empresarial."
+      title: "Direito Imobiliário", 
+      desc: "Assessoria completa em negócios imobiliários de alto padrão, incorporações, leilões e segurança preventiva em transações imobiliárias urbanas e rurais.",
+      bg: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=600",
+      link: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Freitas%20e%20Souza%20Advogados.%20Gostaria%20de%20um%20atendimento%20jur%C3%ADdico%20especializado%20em%20Direito%20Imobili%C3%A1rio."
     },
     { 
       id: 2, 
       icon: Landmark, 
-      title: "Planejamento Patrimonial", 
-      desc: "Estruturação de holdings familiares, proteção de ativos, auditoria documental e planejamento sucessório inteligente.",
-      bg: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=600",
-      link: "https://wa.me/5583998765432?text=Ol%C3%A1%2C%20Dra.%20Wellem%20Dias.%20Gostaria%20de%20um%20atendimento%20jur%C3%ADdico%20especializado%20em%20Planejamento%20Patrimonial."
+      title: "Regularização de Imóveis", 
+      desc: "Regularizações complexas urbanas e rurais, usucapião judicial e extrajudicial, procedimentos cartorários de escrituras, averbações e desmembramentos.",
+      bg: "/imovel_luxo_home.png",
+      link: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Freitas%20e%20Souza%20Advogados.%20Gostaria%20de%20um%20atendimento%20jur%C3%ADdico%20especializado%20em%20Regulariza%C3%A7%C3%A3o%20de%20Im%C3%B3veis."
     },
     { 
       id: 3, 
-      icon: Coins, 
-      title: "Direito Bancário & Juros Abusivos", 
-      desc: "Revisão judicial de contratos bancários abusivos, suspensão de leilões e repactuação de dívidas de alta complexidade.",
-      bg: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=600",
-      link: "https://wa.me/5583998765432?text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%20Victor.%20Gostaria%20de%20uma%20consulta%20sobre%20Direito%20Banc%C3%A1rio%20e%20Revis%C3%A3o%20de%20Juros."
+      icon: FileText, 
+      title: "Planejamento Sucessório", 
+      desc: "Estruturação inteligente de partilha de heranças, testamentos, doações em vida, acordos de sócios e blindagem de patrimônio familiar.",
+      bg: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=600",
+      link: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Freitas%20e%20Souza%20Advogados.%20Gostaria%20de%20um%20atendimento%20jur%C3%ADdico%20especializado%20em%20Planejamento%20Sucess%C3%B3rio."
     },
     { 
       id: 4, 
-      icon: HeartHandshake, 
-      title: "Direito de Família", 
-      desc: "Sucessões, partilha patrimonial, divórcios consensuais ou litigiosos e inventários rápidos com máximo sigilo e respeito.",
-      bg: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=600",
-      link: "https://wa.me/5583998765432?text=Ol%C3%A1%2C%20Dra.%20Ana%20Beatriz.%20Gostaria%20de%20agendar%20um%20atendimento%20sobre%20Direito%20de%20Fam%C3%ADlia."
+      icon: Briefcase, 
+      title: "Direito Empresarial & Societário", 
+      desc: "Constituição de holdings familiares e patrimoniais, blindagem empresarial, governança corporativa preventiva, fusões e reestruturações societárias.",
+      bg: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600",
+      link: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Freitas%20e%20Souza%20Advogados.%20Gostaria%20de%20um%20atendimento%20jur%C3%ADdico%20especializado%20em%20Direito%20Empresarial."
     },
     { 
       id: 5, 
-      icon: FileText, 
-      title: "Previdenciário & Aposentadorias", 
-      desc: "Planejamento previdenciário, concessão de aposentadorias de regimes diversos e benefícios assistenciais no INSS.",
-      bg: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=600",
-      link: "https://wa.me/5583998765432?text=Ol%C3%A1%2C%20Dra.%20Ana%20Beatriz.%20Gostaria%20de%20agendar%20um%20atendimento%20sobre%20Aposentadoria."
+      icon: Scale, 
+      title: "Estruturação Contratual", 
+      desc: "Elaboração, análise minuciosa de riscos e revisão jurídica de contratos imobiliários, comerciais e corporativos de alto padrão.",
+      bg: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800",
+      link: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Freitas%20e%20Souza%20Advogados.%20Gostaria%20de%20um%20atendimento%20jur%C3%ADdico%20especializado%20em%20Estrutura%C3%A7%C3%A3o%20Contratual."
     },
     { 
       id: 6, 
-      icon: Scale, 
-      title: "Trabalhista & Propriedade Intelectual", 
-      desc: "Defesa estratégica do trabalhador, auditoria preventiva para empresas e registro e proteção de marcas, patentes e ativos intelectuais.",
+      icon: HeartHandshake, 
+      title: "Inventários & Partilhas", 
+      desc: "Condução célere de inventários extrajudiciais em cartório ou judiciais, divórcios consensuais e partilha de bens com máximo respeito e sigilo.",
       bg: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=600",
-      link: "https://wa.me/5583998765432?text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%20Victor.%20Gostaria%20de%20uma%20consulta%20estrat%C3%A9gica%20em%20Direito%20Trabalhista%20e%20Intelectual."
+      link: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Freitas%20e%20Souza%20Advogados.%20Gostaria%20de%20um%20atendimento%20jur%C3%ADdico%20especializado%20em%20Invent%C3%A1rios%20e%20Partilhas."
     },
   ];
 

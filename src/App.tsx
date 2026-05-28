@@ -22,33 +22,33 @@ function SEOManager() {
   const location = useLocation();
 
   useEffect(() => {
-    let title = "DIAS Advocacia | Advocacia de Elite & Corporativa";
-    let description = "DIAS Advocacia é uma banca jurídica boutique sob a liderança da Dra. Wellem Dias. Atuação em Direito Empresarial, Bancário, de Família, Previdenciário e Trabalhista.";
+    let title = "Freitas e Souza | Direito Imobiliário, Sucessório e Empresarial";
+    let description = "Freitas e Souza Advogados é um escritório boutique sob a liderança das advogadas Gisely Sousa e Tereza Freitas. Especialistas em Direito Imobiliário, Sucessório e Empresarial.";
 
     switch (location.pathname) {
       case "/":
-        title = "DIAS Advocacia | Advocacia de Elite & Corporativa";
-        description = "DIAS Advocacia é uma banca jurídica boutique sob a liderança da Dra. Wellem Dias. Especialistas em Direito Empresarial, Bancário, de Família, Previdenciário e Trabalhista em Campina Grande/PB.";
+        title = "Freitas e Souza | Direito Imobiliário, Sucessório e Empresarial";
+        description = "Freitas e Souza Advogados é um escritório boutique sob a liderança das advogadas Gisely Sousa e Tereza Freitas. Especialistas em Direito Imobiliário, Sucessório e Empresarial em João Pessoa/PB.";
         break;
       case "/sobre":
-        title = "Nossa História & Valores | DIAS Advocacia";
-        description = "Conheça a história, o método rigoroso de trabalho e os pilares de transparência e excelência da DIAS Advocacia em Campina Grande/PB.";
+        title = "Sobre Nós | Freitas e Souza Advogados";
+        description = "Conheça a história de Gisely Sousa e Tereza Freitas, nosso método estratégico de trabalho e nosso compromisso com a proteção patrimonial dos nossos clientes.";
         break;
       case "/advogados":
-        title = "Nossa Banca de Advogados | DIAS Advocacia";
-        description = "Conheça nosso corpo jurídico de elite: Dra. Wellem Dias, Dra. Ana Beatriz e Dr. João Victor. Profissionais altamente qualificados para proteger seus interesses.";
+        title = "Nossa Banca de Advogados | Freitas e Souza";
+        description = "Conheça nossa equipe: Dra. Gisely Sousa e Dra. Tereza Freitas. Advogadas de elite prontas para proteger seus interesses com segurança e excelência.";
         break;
       case "/atuacao":
-        title = "Áreas de Atuação Jurídica | DIAS Advocacia";
-        description = "Oferecemos assessoria jurídica de alto padrão em Direito Empresarial, Regularização Imobiliária, Direito Bancário, Família, Previdenciário e Trabalhista.";
+        title = "Áreas de Atuação | Freitas e Souza Advogados";
+        description = "Oferecemos assessoria jurídica de alto padrão em Direito Imobiliário, Regularização de Imóveis, Planejamento Sucessório, Inventários e Direito Empresarial.";
         break;
       case "/blog":
-        title = "Inteligência Jurídica & Notícias | DIAS Advocacia";
-        description = "Acompanhe artigos informativos, novidades jurisprudenciais e inteligência jurídica escritas diretamente pela nossa banca de advogados seniores.";
+        title = "Blog Jurídico & Notícias | Freitas e Souza";
+        description = "Acompanhe artigos informativos, análises de mercado e novidades jurisprudenciais sobre negócios imobiliários, sucessões e estruturação de contratos.";
         break;
       case "/contato":
-        title = "Fale com um Especialista | DIAS Advocacia";
-        description = "Entre em contato direto com a nossa banca boutique no Centro de Campina Grande/PB e agende uma consulta estratégica presencial ou virtual.";
+        title = "Fale Conosco | Freitas e Souza Advogados";
+        description = "Entre em contato conosco na Avenida Pombal, Manaíra, João Pessoa/PB. Agende uma consulta jurídica especializada.";
         break;
       default:
         break;

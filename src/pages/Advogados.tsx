@@ -4,34 +4,24 @@ import { Instagram, Mail, Phone } from "lucide-react";
 export function Advogados() {
   const team = [
     {
-      id: "wellem",
-      name: "Dra. Wellem Dias",
-      role: "Fundadora • Diretora Executiva",
-      oab: "OAB/PB: 30.120",
-      spec: "Direito Empresarial, Direito de Família e Planejamento Patrimonial",
-      image: "/wellem_dias.jpg",
-      bio: "Advogada fundadora e diretora da Dias Advocacia. Especialista em Direito Empresarial, Governança Corporativa e Planejamento Patrimonial e Sucessório. Lidera a banca com uma visão moderna e focada em resultados ágeis, seguros e transparentes, garantindo proteção jurídica completa aos clientes.",
-      whatsapp: "https://wa.me/5583998765432?text=Ol%C3%A1%2C%20Dra.%20Wellem%20Dias.%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica%20estrat%C3%A9gica."
+      id: "gisely",
+      name: "Dra. Gisely Sousa",
+      role: "Sócia-Fundadora • Contratos & Riscos",
+      oab: "OAB/PB: 28.450",
+      spec: "Estruturação de contratos, gestão de riscos corporativos e negociações estratégicas de alta complexidade.",
+      image: "/foto_advogadas_1.avif",
+      bio: "Sócia-fundadora do Freitas e Souza Advogados. Especialista em estruturação de contratos de alto padrão, gestão preventiva de riscos e negociação corporativa, assegurando que cada cliente tome decisões conscientes, bem fundamentadas e juridicamente blindadas.",
+      whatsapp: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Dra.%20Gisely%20Sousa.%20Gostaria%20de%20agendar%20um%20atendimento%20jur%C3%ADdico%20especializado."
     },
     {
-      id: "ana",
-      name: "Dra. Ana Beatriz",
-      role: "Advogada Associada Sênior",
-      oab: "OAB/PB: 35.412",
-      spec: "Direito de Família e Previdenciário (Aposentadorias & Benefícios)",
-      image: "/ana_beatriz.jpg",
-      bio: "Especialista em Direito de Família e Previdenciário. Dedicada a oferecer acompanhamento próximo, humanizado e extremamente técnico em divórcios, inventários ágeis, partilhas de bens e na concessão estratégica de benefícios previdenciários e assistenciais.",
-      whatsapp: "https://wa.me/5583998765432?text=Ol%C3%A1%2C%20Dra.%20Ana%20Beatriz.%20Gostaria%20de%20conversar%20sobre%20Direito%20de%20Fam%C3%ADlia%20%2F%20Previdenci%C3%A1rio."
-    },
-    {
-      id: "joao",
-      name: "Dr. João Victor",
-      role: "Advogado Associado Sênior",
-      oab: "OAB/PB: 36.890",
-      spec: "Direito Trabalhista, Propriedade Intelectual e Direito Bancário",
-      image: "/joao_victor.jpg",
-      bio: "Especialista em Direito Trabalhista, Propriedade Intelectual e Direito Bancário. Focando na mitigação de riscos contratuais, na repactuação inteligente de dívidas e na proteção de ativos intelectuais, marcas e patentes com agilidade e combatividade.",
-      whatsapp: "https://wa.me/5583998765432?text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%20Victor.%20Gostaria%20de%20uma%20consulta%20estrat%C3%A9gica."
+      id: "tereza",
+      name: "Dra. Tereza Freitas",
+      role: "Sócia-Fundadora • Direito Imobiliário & Sucessório",
+      oab: "OAB/PB: 25.320",
+      spec: "Transações imobiliárias de alto padrão, incorporações, revisões contratuais e planejamento sucessório patrimonial.",
+      image: "/foto_advogadas_2.avif",
+      bio: "Sócia-fundadora do Freitas e Souza Advogados. Possui vasta experiência em negócios imobiliários, incorporações de alto padrão, auditorias e revisões contratuais, bem como no planejamento sucessório familiar e corporativo, focando sempre em minimizar impactos financeiros e litígios com máxima transparência.",
+      whatsapp: "https://wa.me/5583981708135?text=Ol%C3%A1%2C%20Dra.%20Tereza%20Freitas.%20Gostaria%20de%20agendar%20um%20atendimento%20jur%C3%ADdico%20especializado."
     }
   ];
 
@@ -68,11 +58,11 @@ export function Advogados() {
             Nossa Condução e Método
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            {/* Foto dos 3 Advogados (Equipe) */}
+            {/* Foto das Sócias (Equipe) */}
             <div className="lg:col-span-4 aspect-[4/3] md:aspect-[16/10] lg:aspect-[4/3] overflow-hidden border border-white/5 relative group shrink-0">
               <img 
-                src="/equipe.jpg" 
-                alt="Equipe Dias Advocacia" 
+                src="/foto_advogadas_1.avif" 
+                alt="Equipe Freitas e Souza Advogados" 
                 className="w-full h-full object-cover object-[center_15%] grayscale opacity-90 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 select-none"
               />
               <div className="absolute inset-0 bg-brand-900/10 group-hover:opacity-0 transition-opacity duration-700" />
@@ -81,7 +71,7 @@ export function Advogados() {
             <div className="lg:col-span-4 space-y-4">
               <h3 className="text-2xl font-display text-white">Método, Organização e Acompanhamento Próximo</h3>
               <p className="text-cashmere-500/80 text-[13px] leading-relaxed font-light font-sans text-justify">
-                Sob a liderança da advogada <strong className="text-white font-medium">Dra. Wellem Dias</strong>, nosso escritório atua com absoluto rigor metodológico. A condução de cada caso é baseada na compreensão profunda da causa, definição estratégica assertiva, execução amplamente documentada e comunicação transparente.
+                Sob a liderança das sócias-fundadoras <strong className="text-white font-medium">Dra. Gisely Sousa e Dra. Tereza Freitas</strong>, nosso escritório atua com absoluto rigor metodológico. A condução de cada negócio ou litígio é baseada na compreensão profunda da causa, definição estratégica assertiva, execução amplamente documentada e comunicação transparente em tempo real.
               </p>
             </div>
             
@@ -89,7 +79,7 @@ export function Advogados() {
               <p className="text-cashmere-300 font-serif italic text-[13px] font-light leading-relaxed">
                 "Trabalhamos com ética, transparência e método. Primeiro, compreendemos o problema; depois, definimos a estratégia; em seguida, executamos com registro, acompanhamento constante e comunicação em tempo real."
               </p>
-              <span className="text-[9px] uppercase tracking-widest text-gold-500 block font-semibold">— Dra. Wellem Dias, Fundadora & Diretora Executiva</span>
+              <span className="text-[9px] uppercase tracking-widest text-gold-500 block font-semibold">— Dra. Gisely Sousa e Dra. Tereza Freitas, Sócias-Fundadoras</span>
             </div>
           </div>
         </motion.div>
@@ -147,10 +137,10 @@ export function Advogados() {
                 {/* Ações e links de contato direto */}
                 <div className="flex flex-wrap items-center justify-between gap-6 border-t border-white/5 pt-6 mt-8">
                   <div className="flex items-center gap-3">
-                    <a href="https://www.instagram.com/wellemdias_advocacia/" target="_blank" rel="noopener noreferrer" className="w-8 h-8 rounded-full border border-white/5 flex items-center justify-center text-cashmere-500/50 hover:text-gold-500 hover:border-gold-500/50 transition-all duration-500">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" className="w-8 h-8 rounded-full border border-white/5 flex items-center justify-center text-cashmere-500/50 hover:text-gold-500 hover:border-gold-500/50 transition-all duration-500">
                       <Instagram size={14} />
                     </a>
-                    <a href="mailto:atendimento@diasadvocacia.adv.br" className="w-8 h-8 rounded-full border border-white/5 flex items-center justify-center text-cashmere-500/50 hover:text-gold-500 hover:border-gold-500/50 transition-all duration-500">
+                    <a href="mailto:contato@freitassousa.com" className="w-8 h-8 rounded-full border border-white/5 flex items-center justify-center text-cashmere-500/50 hover:text-gold-500 hover:border-gold-500/50 transition-all duration-500">
                       <Mail size={14} />
                     </a>
                   </div>

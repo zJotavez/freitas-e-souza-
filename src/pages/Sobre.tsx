@@ -21,7 +21,7 @@ export function Sobre() {
           </div>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-extralight text-white max-w-5xl leading-[1.1] text-balance">
             Compromisso inabalável com a <br/>
-            <span className="font-serif italic font-light text-gold-500">verdade e a excelência.</span>
+            <span className="font-serif italic font-light text-gold-500">sua segurança patrimonial.</span>
           </h1>
         </motion.div>
 
@@ -33,23 +33,23 @@ export function Sobre() {
             className="space-y-6 text-[15px] text-cashmere-500/80 leading-relaxed font-light font-sans"
           >
             <p>
-              Sob a liderança da advogada sócia-fundadora <strong className="text-white font-medium">Dra. Wellem Dias</strong>, a Dias Advocacia consolidou-se como uma banca jurídica boutique de alta performance, pautada por uma ética intransigente, rigor metodológico e acompanhamento próximo de cada caso.
+              Sob a liderança das advogadas sócias-fundadoras <strong className="text-white font-medium">Dra. Gisely Sousa</strong> e <strong className="text-white font-medium">Dra. Tereza Freitas</strong>, o escritório **Freitas e Souza Advogados** consolidou-se como uma banca jurídica boutique de alta performance em João Pessoa/PB, pautada por ética intransigente, rigor metodológico e acompanhamento próximo de cada cliente.
             </p>
             <p>
-              Com sede em Campina Grande/PB, nossa condução jurídica é pautada por quatro passos fundamentais: primeiro, compreendemos a complexidade do problema; segundo, desenhamos a estratégia processual ou consultiva sob medida; terceiro, executamos com registro minucioso; e, por fim, mantemos uma comunicação totalmente clara e transparente em tempo real com nossos clientes.
+              Atuamos com excelência nas áreas de **Direito Imobiliário, Sucessório, Contratual e Empresarial**, garantindo não apenas conformidade jurídica rígida, mas também redução expressiva de riscos, otimização financeira e blindagem patrimonial para indivíduos, famílias e empresas.
             </p>
             <p>
-              Operamos em regime de alta especialização nas áreas de Direito Empresarial, Planejamento Patrimonial, Direito de Família, Previdenciário, Trabalhista e Direito Bancário. Nosso compromisso é entregar eficiência, precisão e soluções jurídicas altamente responsáveis para preservar e defender os interesses de nossos representados.
+              Nossa sede, localizada no bairro nobre de Manaíra, foi estruturada para oferecer um atendimento de padrão boutique, onde cada caso é tratado sob análise minuciosa de nossa banca. Desenvolvemos estratégias sob medida que alinham conformidade legal e visão de negócios, garantindo segurança e resultados assertivos.
             </p>
             
             <div className="pt-8 border-t border-white/5 mt-8 space-y-4">
               <div className="flex gap-4 items-start">
                 <div className="w-2 h-2 rounded-full bg-gold-500 mt-2 shrink-0" />
-                <p className="text-xs text-cashmere-400 font-sans"><strong className="text-white font-medium">Método e Organização:</strong> Estratégias processuais baseadas em profundo domínio jurisprudencial e análise criteriosa de riscos.</p>
+                <p className="text-xs text-cashmere-400 font-sans"><strong className="text-white font-medium">Método e Organização:</strong> Estratégias processuais baseadas em profundo domínio jurisprudencial e análise criteriosa de riscos documentais.</p>
               </div>
               <div className="flex gap-4 items-start">
                 <div className="w-2 h-2 rounded-full bg-gold-500 mt-2 shrink-0" />
-                <p className="text-xs text-cashmere-400 font-sans"><strong className="text-white font-medium">Transparência Total:</strong> Relatórios detalhados de andamentos e acompanhamento acessível direto com os sócios.</p>
+                <p className="text-xs text-cashmere-400 font-sans"><strong className="text-white font-medium">Transparência Total:</strong> Relatórios detalhados de andamentos e acompanhamento acessível direto com as sócias.</p>
               </div>
             </div>
           </motion.div>
@@ -60,16 +60,16 @@ export function Sobre() {
             transition={{ delay: 0.3, duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
             className="relative h-[480px] w-full max-w-md mx-auto lg:mx-0 select-none"
           >
-            {/* Imagem 1: Sala de Reunião Corporativa Luxuosa (Fundo) */}
+            {/* Imagem 1: Imóvel de Luxo João Pessoa (Fundo) */}
             <div className="absolute inset-y-6 right-6 left-12 overflow-hidden border border-white/[0.04] shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&q=80&w=800" 
-                alt="Dias Advocacia - Sala de Conferências" 
+                src="/imovel_luxo_home.png" 
+                alt="Freitas e Souza - Empreendimento Imobiliário de Luxo" 
                 className="w-full h-full object-cover grayscale opacity-80 hover:opacity-100 transition-opacity duration-750"
               />
             </div>
 
-            {/* Imagem 2: Balança da Justiça e Livros Clássicos (Sobreposta na Frente) */}
+            {/* Imagem 2: Foto de Sócias (Sobreposta na Frente) */}
             <motion.div
               initial={{ opacity: 0, x: -20, y: 20 }}
               whileInView={{ opacity: 1, x: 0, y: 0 }}
@@ -78,8 +78,8 @@ export function Sobre() {
               className="absolute -bottom-4 left-0 w-2/3 aspect-[4/3] border-[6px] border-brand-900 shadow-2xl overflow-hidden z-20"
             >
               <img 
-                src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=600" 
-                alt="Dias Advocacia - Balança da Justiça" 
+                src="/foto_advogadas_1.avif" 
+                alt="Dra. Gisely Sousa e Dra. Tereza Freitas" 
                 className="w-full h-full object-cover grayscale opacity-90 hover:opacity-100 transition-opacity duration-750"
               />
             </motion.div>

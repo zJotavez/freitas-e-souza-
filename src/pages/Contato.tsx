@@ -90,12 +90,12 @@ export function Contato() {
                     style={{ colorScheme: 'dark' }}
                   >
                     <option className="bg-brand-900" value="">Selecione...</option>
-                    <option className="bg-brand-900" value="empresarial">Direito Empresarial & Governança</option>
-                    <option className="bg-brand-900" value="familia">Direito de Família & Sucessões</option>
-                    <option className="bg-brand-900" value="previdenciario">Previdenciário & Aposentadorias</option>
-                    <option className="bg-brand-900" value="trabalhista">Direito Trabalhista</option>
-                    <option className="bg-brand-900" value="bancario">Direito Bancário & Juros Abusivos</option>
-                    <option className="bg-brand-900" value="propriedade">Propriedade Intelectual & Marcas</option>
+                    <option className="bg-brand-900" value="imobiliario">Direito Imobiliário & Transações</option>
+                    <option className="bg-brand-900" value="regularizacao">Regularização de Imóveis</option>
+                    <option className="bg-brand-900" value="sucessorio">Planejamento Sucessório & Patrimonial</option>
+                    <option className="bg-brand-900" value="empresarial">Direito Empresarial & Societário</option>
+                    <option className="bg-brand-900" value="contratos">Estruturação & Análise de Contratos</option>
+                    <option className="bg-brand-900" value="inventarios">Inventários & Partilhas</option>
                     <option className="bg-brand-900" value="outro">Outro</option>
                   </select>
                   {errors.subject && <span className="text-red-400 text-xs mt-1 block">{errors.subject.message}</span>}
@@ -140,12 +140,12 @@ export function Contato() {
                   <div>
                     <h4 className="text-white font-medium text-sm tracking-wide mb-1">Nosso Endereço</h4>
                     <a 
-                      href="https://share.google/OqIFiSvPTdZo2Divq" 
+                      href="https://www.google.com/maps?q=Av.+Pombal,+1504+-+Mana%C3%ADra+Jo%C3%A3o+Pessoa+-+PB+58038-242" 
                       target="_blank" 
                       rel="noopener noreferrer" 
                       className="text-cashmere-500/70 text-xs leading-relaxed font-light hover:text-gold-500 transition-colors"
                     >
-                      Av. Floriano Peixoto, 546 - Sala 302<br />Centro, Campina Grande - PB<br />CEP: 58400-110
+                      Avenida Pombal, n˚ 1504<br />Manaíra, João Pessoa - PB<br />CEP: 58038-242
                     </a>
                   </div>
                 </li>
@@ -156,12 +156,12 @@ export function Contato() {
                   <div>
                     <h4 className="text-white font-medium text-sm tracking-wide mb-1">Contato Telefônico</h4>
                     <a 
-                      href="https://wa.me/5583998765432" 
+                      href="https://wa.me/5583981708135" 
                       target="_blank" 
                       rel="noopener noreferrer" 
                       className="text-cashmere-500/70 text-xs leading-relaxed font-light hover:text-gold-500 transition-colors"
                     >
-                      +55 (83) 99876-5432 (WhatsApp Central)
+                      +55 (83) 98170-8135 (WhatsApp Central)
                     </a>
                   </div>
                 </li>
@@ -172,10 +172,10 @@ export function Contato() {
                   <div>
                     <h4 className="text-white font-medium text-sm tracking-wide mb-1">E-mail</h4>
                     <a 
-                      href="mailto:atendimento@diasadvocacia.adv.br" 
+                      href="mailto:contato@freitassousa.com" 
                       className="text-cashmere-500/70 text-xs leading-relaxed font-light hover:text-gold-500 transition-colors"
                     >
-                      atendimento@diasadvocacia.adv.br
+                      contato@freitassousa.com
                     </a>
                   </div>
                 </li>
@@ -184,8 +184,8 @@ export function Contato() {
               {/* Styled Google Maps iframe directly integrated */}
               <div className="w-full h-[280px] relative border border-white/[0.05] shadow-2xl overflow-hidden group">
                 <iframe
-                  title="Google Maps Dias Advocacia Contato"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.406981440786!2d-35.8848772!3d-7.2287239!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7aee0f9191d9b3d%3A0x6e2a2223fa8c9d4b!2sR.%20Afonso%20Campos%2C%20304%20-%20Centro%2C%20Campina%20Grande%20-%20PB%2C%2058400-235!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                  title="Google Maps Freitas e Souza Contato"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.20815340624!2d-34.8385721!3d-7.100429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ace817e750e393%3A0xe54e605d8f338d3!2sAv.%20Pombal%2C%201504%20-%20Mana%C3%ADra%2C%20Jo%C3%A3o%20Pessoa%20-%20PB%2C%2058038-242!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
                   className="w-full h-full border-0 dark-map absolute inset-0 z-10 transition-all duration-700"
                   allowFullScreen={false}
                   loading="lazy"
